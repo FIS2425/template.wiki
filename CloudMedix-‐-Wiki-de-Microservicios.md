@@ -10,6 +10,8 @@
 |     Ejemplo            |       Ejemplo       |         Ejemplo   |     Ejemplo      |     Ejemplo            ||                        |                        |                        |                        |                        ||                        |                        |                        |                        |                        ||                        |                        |                        |                        |                        ||                        |                        |                        |                        |                        |
 | **Características Avanzadas (Microservicio 2)** | **Características Avanzadas (Microservicio 2)** | **Características Avanzadas (Microservicio 2)** | **Características Avanzadas (Microservicio 2)** | **Características Avanzadas (Microservicio 2)** |
 |     Ejemplo          |          Ejemplo |           Ejemplo    |       Ejemplo        |         Ejemplo       ||                        |                        |                        |                        |                        ||                        |                        |                        |                        |                        ||                        |                        |                        |                        |                        ||                        |                        |                        |                        |                        |
+
+
 **Leyenda de Equipos**:
 - Equipo 1: Antonio Rodríguez Ruiz y Álvaro González Frías
 - Equipo 2: María García Cáceres y Manuel Sánchez Jiménez
